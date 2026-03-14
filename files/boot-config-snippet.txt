@@ -1,0 +1,2 @@
+# IMX519 camera
+dtoverlay=imx519,cam0
